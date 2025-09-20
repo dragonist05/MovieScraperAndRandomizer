@@ -1,0 +1,1 @@
+This project is about web scraping and storing the data. It scrapes from IMBD Top 250. I also added a random generator to print a movie for you to watch.
